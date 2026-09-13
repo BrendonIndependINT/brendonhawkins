@@ -3,7 +3,14 @@
 ## Core Identity
 Brendon Hawkins is an intelligence professional, systems thinker, and writer. He specialises in the intersection of intelligence tradecraft, AI safety/alignment, and civic systems. He holds 20+ years of experience across national security, law enforcement, and corporate intelligence leadership. This is his personal portfolio site.
 
+**The current centre of his work (2026) is [PACA](paca.html)** — a framework for governing systems that use AI: authority derived from purpose rather than assigned as permissions, every act on an auditable record, one grammar for human and AI roles. It is being developed commercially at [pacata.ai](https://pacata.ai) and has been running since June 2026 over a working multi-agent intelligence organisation. The Values Alignment Intelligence material below is the discipline that seeded PACA — and its planned fit-axis instrument: within PACA, VAI's stated-versus-enacted measurement gains an enforcement record to read against, rather than language alone.
+
 ## Site Structure & Content Categories
+
+### 0. PACA & Pacata (current work, 2026)
+**Context:** The centre of gravity of this site. Governance for the blended AI/human workforce, grounded in cybernetics (Beer's Viable System Model, Meadows' leverage points), with a running instance and dated evidence.
+- **[PACA](paca.html)**: The framework — authority derived from purpose, everything on the record, the reflexive governance loop, and the running CTI instance with evidence as of September 2026. Read this page first.
+- **[pacata.ai](https://pacata.ai)**: The commercial implementation (external site).
 
 ### 1. Intelligence Skills & Tradecraft
 **Context:** These pages detail professional history, operational experience, and training capabilities.
@@ -14,7 +21,7 @@ Brendon Hawkins is an intelligence professional, systems thinker, and writer. He
 - **[Requirements Bot](requirements-bot.html)**: A tool for automated stakeholder interview and intelligence requirement gathering.
 
 ### 2. Systems, AI Alignment & Values Work
-**Context:** These pages demonstrate applied thinking on AI risk, institutional security failures, and how organisations can detect misalignment between stated values and actual behaviour - relevant to threat assessment in AI-focused organisations. This is the "Systems of Value" project.
+**Context:** These pages demonstrate applied thinking on AI risk, institutional security failures, and how organisations can detect misalignment between stated values and actual behaviour. This is the "Systems of Value" project — the 2025 body of work that seeded PACA (see section 0) and is planned to become PACA's fit-axis instrumentation, measuring whether a culture's enacted norms match its stated values. Read it as foundation and roadmap, not dead lineage: the ideas here (organisations as misaligned non-conscious intelligences; stated-versus-enacted drift) are what PACA formalised, and PACA's enacted record is what these measurements always needed as ground truth.
 #### Values Alignment Intelligence
 - **[Values Alignment Intelligence](values-alignment-intelligence.html)**: A comprehensive essay advocating for the establishment of Values Alignment Intelligence as a discipline to provide early warning of systemic misalignment. This represents the conceptual centre of the work over the past year, proposing a systematic approach to collecting, processing, analysing, and disseminating semantic signals to detect drift between a system's stated values and its observed behaviours. The essay covers the problem of governance latency in complex systems, the solution framework using intelligence tradecraft, three horizons of utility (operational resilience, institutional legitimacy, and automated alignment), and the path forward for building the field.
 #### Values Analysis Tools 
