@@ -52,7 +52,7 @@ Brendon Hawkins is an intelligence professional, systems thinker, and writer. He
 
 ## Full Content Archive
 
-For complete, unabridged content from all pages on this site, including full blog posts, presentations, and project descriptions, see **[llms-full.txt](llms-full.txt)**. This comprehensive document (~48,000 words) contains the complete text content from all pages, converted to markdown format for use with language models.
+For the consolidated content of this site, including full blog posts, presentations, and project descriptions, see **[llms-full.txt](llms-full.txt)**. This document (~50,000 words) contains the text of the site converted to markdown format for use with language models; the three data-heavy values-analysis project pages and the blog listing are summarised there rather than reproduced in full.
 
 ---
 

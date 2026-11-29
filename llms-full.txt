@@ -1,10 +1,10 @@
 # Brendon Hawkins - Full Website Content
 
-This document contains the complete text content from all pages on brendonhawkins.com, converted to markdown format for use with language models.
+This document contains the text content of brendonhawkins.com, converted to markdown format for use with language models. Essays, blog posts, presentations, and most project pages are reproduced in full. Four data-heavy pages are summarised rather than reproduced: the Political Values Analysis, Regulator Values Analysis, and Worldview Analysis project pages (whose per-value definitions and evidence run to tens of thousands of words) and the blog listing page. See the linked pages for their full content.
 
 ##Preamble for Language Models
 
-This document is a complete, consolidated representation of the content of brendonhawkins.com, provided in markdown format for use by language models, researchers, and analytical systems.
+This document is a consolidated representation of the content of brendonhawkins.com, provided in markdown format for use by language models, researchers, and analytical systems.
 
 It is intended to be read as a coherent corpus, not as a collection of independent pages. The material spans essays, project descriptions, technical demonstrations, and reflective writing, all oriented around a single through-line: how human values are encoded, distorted, and lost within complex systems — and how those values might be made legible again using intelligence tradecraft and artificial intelligence.
 
@@ -90,7 +90,7 @@ This site brings together everything I'm working on - AI tools that surface hidd
 
 **About**
 
-My background, philosophy, and what drives my work.
+My background and what drives my work.
 
 *Image:* [./assets/img/square/brendon.jpg](./assets/img/square/brendon.jpg) - About Section Image
 
@@ -169,7 +169,7 @@ IndependINT came into existence in 2018 as a space for Jack and Brendon to explo
 
 #### Training & Education
 
-As an intelligence leader, I know how hard it is to find intelligence training for analysts. I had the privilege of being trained through the military and national security system and spent three years as a training manager at Australian Signals Directorate. This training gap is something acknowledged by my peers, particularly those working in the corporate sector. It led me to delivering a presentation at AISA Cyber Conference in 2024 titled *Teaching the Intelligence Bits of CTI*. It resonated with other intelligence managers, so I decided to write the training curriculum that I would want for myself and my analysts.
+As an intelligence leader, I know how hard it is to find intelligence training for analysts. I had the privilege of being trained through the military and national security system and spent three years as a training manager in that same space. This training gap is something acknowledged by my peers, particularly those working in the corporate sector. It led me to delivering a presentation at AISA Cyber Conference in 2024 titled *Teaching the Intelligence Bits of CTI*. It resonated with other intelligence managers, so I decided to write the training curriculum that I would want for myself and my analysts.
 
 This year I've been slowly working on developing content to teach intelligence fundamentals for the artificial intelligence age. It focusses on training analysts in developing an intelligence mindset and building the skills to solve a variety of problems rather than domain knowledge. We're almost finished developing the first two courses, *Fundamentals of Intelligence* and *Intelligence Tradecraft*, with *Data-Driven Intelligence Analysis* to follow mid next year.
 
@@ -250,15 +250,26 @@ By the end of the course, participants will not only understand core analytic co
 **URL:** https://brendonhawkins.com/projects.html  
 **Page Title:** Projects - Brendon Hawkins
 
+#### PACA — Governing the Blended AI/Human Workforce
+
+A framework for governing systems that use AI: authority derived from purpose, every act on the record. Running since June 2026 over a working intelligence organisation.
+
+**PACA: Purpose-Derived Governance for Agentic Systems**
+
+The centre of my current work, being developed commercially at [pacata.ai](https://pacata.ai). Authority derived from purpose rather than assigned as permissions; everything on an auditable record; one grammar for human and AI roles; governance that improves off its own findings. Values Alignment Intelligence was the precursor discipline — it matured into this.
+
+*Status: Running — governing a live multi-agent intelligence organisation since June 2026*
+*Image:* [./assets/img/paca-header.jpg](./assets/img/paca-header.jpg) - PACA — Geelong from a hot air balloon at dawn
+
 #### Values Alignment Intelligence
 
 A discipline to provide early warning of systemic misalignment through AI-powered values analysis.
 
 **Values Alignment Intelligence: A New Discipline for Detecting Systemic Drift**
 
-This essay represents the conceptual centre of the work over the past year. It's the end of the first phase of this work and the beginning of whatever comes next.
+The discipline that seeded PACA — and its planned fit instrument. VAI proposed detecting drift between a system's stated values and its observed behaviours; within PACA that measurement gains what it always needed: an enacted record to read against, rather than language alone. The essay stands as the conceptual foundation; the fit/health axis of PACA is where it's headed.
 
-*Status: A Good Start*  
+*Status: Foundation — becomes PACA's fit-axis instrumentation*
 *Image:* [./assets/img/header-background.jpg](./assets/img/header-background.jpg) - Values Alignment Intelligence
 
 #### Intelligence Analysis & IndependINT
@@ -359,7 +370,7 @@ Systemic failures don't just happen. When artefacts like regulatory investigatio
 
 The current governance tools that institutions have at their disposal can't detect failures until after the harm has occurred. We monitor financial liquidity and cyber threats in real time, but we only monitor values alignment episodically. The corrective feedback loops that our institutions employ to detect values drift, things like elections, audits, and investigations, are always reactive.
 
-Aligning a system to its goals, which are constructed from the logic of the values of its stakeholders, is a central function of leadership. The core responsibility of senior leaders is to keep organisations on track so that they are achieving their purpose in line with community expectations. The absence of information on misalignment in systems, which sits upstream from goals and operational design, is a gap which means that there are delays in the feedback loops that exposes institutions to risks.
+Aligning a system to its goals, which are constructed from the logic of the values of its stakeholders, is a central function of leadership. The core responsibility of senior leaders is to keep organisations on track so that they are achieving their purpose in line with community expectations. The absence of information on values misalignment in systems, which sits upstream from goals and operational design, is a gap which means that there are delays in the feedback loops that exposes institutions to risks.
 
 Advances in artificial intelligence may provide us with the opportunity to measure values alignment in human systems in real time. Large language models (LLMs) can extract normative values statements from the artefacts produced by leaders and stakeholders in a system, and can compare them to the processes, actions, behaviours, and motives the system produces. When analysed as an intelligence domain, this information can inform risk owners and senior leadership of systemic misalignment before reputational damage or harms occur.
 
@@ -379,7 +390,7 @@ Values Alignment Intelligence is the systematic collection, processing, analysis
 
 The discipline applies the intelligence cycle to the problem of values alignment:
 
-1. **Planning and Direction:** The organisation formalises its values and goals alongside identifying key stakeholders.
+1. **Planning and Direction:** The organisation formalises its values and goals and identifies its key stakeholders.
 2. **Collection:** Systems ingest unstructured text, such as complaints, internal communications, policy and process documents, and external narratives.
 3. **Processing:** LLMs extract normative claims and values signals at scale.
 4. **Analysis:** Signals are aggregated and analysed to identify patterns of drift, contradiction, and trade-off.
@@ -401,13 +412,13 @@ Finally, as with all intelligence functions, Values Alignment Intelligence carri
 
 ##### A Systems Perspective
 
-Understanding where Values Alignment Intelligence sits within a system clarifies its scope and limits. A mapping of Values Alignment Intelligence to Donella Meadows' Leverage Points: Places to Intervene in a System places Values Alignment Intelligence at point 6, the structure of information flows, and point 9, the length of delays. It introduces new information into a system by producing previously unavailable intelligence of misalignment. It also decreases the length of delays in the system significantly by introducing indicators of misalignment proactively rather than waiting for retrospective examinations.
+Understanding where Values Alignment Intelligence sits within a system clarifies its scope and limits. A mapping of Values Alignment Intelligence to Donella Meadows' [Leverage Points](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/) places Values Alignment Intelligence at point 6, the structure of information flows, and point 9, the length of delays. It introduces new information into a system by producing previously unavailable intelligence of misalignment. It also decreases the length of delays in the system significantly by introducing indicators of misalignment proactively rather than waiting for retrospective examinations.
 
 It provides leaders with opportunities to intervene in at point 3, the goals of the system, as well as all the downstream intervention levers. Values themselves are paradigms, core components of worldview, at point 2 of this hierarchy of systemic intervention. The values that the leaders impart on an organisation, along with those of the stakeholders in a community, are vitally important to inform the goals that a system is trying to achieve and how it is permitted to achieve them.
 
 What Values Alignment Intelligence doesn't do is introduce any new interventions. Instead, it complements existing risk management and governance mechanisms. It is best thought of as a new leading indicator about something that boards, executives, and elected representatives already care about. Conduct risks, culture risks, operational risks, and ESG risks can all be better managed by using the outputs of Values Alignment Intelligence.
 
-Viewed through this framework, Values Alignment Intelligence is a modest, low-friction intervention with the potential to use the tools they already have in a more effective way.
+Viewed through this framework, Values Alignment Intelligence is a modest, low-friction intervention with the potential to use the tools already available to organisations in a more effective way.
 
 ##### Three Horizons of Utility
 
@@ -2212,7 +2223,7 @@ I'm happy to share it with you, feel free to download it and read it.
 
 *Image:* [./assets/img/fullsize/custodians.jpg](./assets/img/fullsize/custodians.jpg) - Custodians Book Cover
 
-This is a placeholder description for the novel "Custodians". Add your synopsis or a brief teaser here.
+A novel in progress. Synopsis coming soon.
 
 **Status:** In Progress / Coming Soon
 
